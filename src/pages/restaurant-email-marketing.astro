@@ -1,0 +1,81 @@
+---
+import Guide from '../layouts/Guide.astro';
+import { faqLd } from '../data/site';
+const faq = [
+  { q: 'How often should a restaurant send emails?', a: 'As often as you have something worth reading. For most small restaurants that is once a week or every two weeks, on the same day, before guests decide where to eat. If you only have news once a month, send once a month.' },
+  { q: 'Can I add guests to my list from their receipts or reservations?', a: 'Only send marketing email to people who said yes to getting it. A reservation or a receipt is not the same as permission. Ask clearly, keep a record of who said yes, and make leaving the list easy.' },
+  { q: 'What should the subject line say?', a: 'What the email is about, in plain words: the dish, the night, the date. “Short rib is back Friday” tells the guest more than a clever pun, and it can be read in one glance on a phone.' },
+];
+---
+<Guide
+  title="Restaurant Email Marketing: What to Send | The Pass"
+  description="Restaurant email marketing for small places: grow a list with permission, six emails worth sending, subject lines, timing and how to tell if it works."
+  path="/restaurant-email-marketing/"
+  name="Restaurant email marketing"
+  h1="Restaurant email marketing that sounds like the host, not an ad"
+  table="04" time="6:05 PM"
+  ld={[faqLd(faq)]}
+>
+  <p class="lead">Your email list is the only marketing channel you own. No algorithm decides who sees it, and nobody can raise the price on you. Restaurant email marketing works when it reads like a note from the host: short, useful, on time. Here's how to build the list and what to send.</p>
+
+  <h2>Ticket 1 · Build the list, with permission</h2>
+  <p>Before you write a single email, you need people who asked to get them. Every guest who joins should know what they're signing up for and say yes to it.</p>
+  <ul>
+    <li><b>A line on the check:</b> “Want our weekly specials? Scan to join.” with a QR code to a short form.</li>
+    <li><b>A sign-up card at the host stand</b>, for guests who prefer pen and paper. Type them in the same night.</li>
+    <li><b>Your website and your social profiles:</b> one field, one button, one sentence on what they'll get.</li>
+    <li><b>Your loyalty program:</b> guests who join it already want to hear from you. Ask for email at the same time and make the box clear. Setting the program up is covered in <a href="/how-to-start-a-restaurant-loyalty-program/">how to start a restaurant loyalty program</a>.</li>
+  </ul>
+  <p>Ask for as little as you can: email first, name if you'll use it, birthday only if you'll send a birthday note. Every extra field loses sign-ups.</p>
+  <div class="callout"><b>Check the rules yourself.</b> Commercial email in the U.S. has legal requirements, such as how people opt out and what your messages must include. Read the Federal Trade Commission's compliance guide for business email before your first send, and ask your lawyer if you're not sure. Text messages have separate consent rules; check those too before you text guests.</div>
+
+  <h2>Ticket 2 · Pick a tool and a sending day</h2>
+  <p>Use an email marketing service rather than your own inbox. It handles sign-up forms, unsubscribe links, and sending to many people without landing in spam. Compare a few on what matters to a small restaurant: a free or low-cost starting plan, easy templates that look good on a phone, and simple reports (opens, clicks).</p>
+  <p>Then pick a day and stick to it. Think about when your guests decide where to eat. For dinner, that's often the afternoon of the same day or a day or two before the weekend. Test two times over a few weeks and keep the one that gets more clicks.</p>
+
+  <h2>Ticket 3 · Six emails worth sending</h2>
+  <p>Most restaurants only need these six. Write them once, then refresh them each season.</p>
+
+  <div class="idea"><p class="when">Send once, right after sign-up</p><h3>1. The welcome</h3><p>Thank them, tell them what to expect (“one email a week, on Thursdays, with what's new”), and give them one reason to come in soon: the dish to try first, the night that's quietest, or a small welcome treat if you offer one. Sign it with a real name.</p></div>
+  <div class="idea"><p class="when">Weekly or every two weeks</p><h3>2. The specials</h3><p>What's new this week, in three items or fewer. One photo of the best one. One link: the menu or the reservation page. If it takes more than thirty seconds to read, cut it.</p></div>
+  <div class="idea"><p class="when">A few days before</p><h3>3. The event</h3><p>A tasting, a guest dish, a named night, a holiday menu. Say what, when, how much (if it's ticketed) and how to book. Send a short reminder the day before to people who didn't open the first one.</p></div>
+  <div class="idea"><p class="when">The week of their birthday</p><h3>4. The birthday</h3><p>If you asked for birthdays, use them. A dessert or a drink for the guest's birthday week brings in a table, not one person. Keep the redemption simple: show the email at the table.</p></div>
+  <div class="idea"><p class="when">When someone goes quiet</p><h3>5. The win-back</h3><p>If you can see who used to come and stopped, send a short, personal note. “We haven't seen you in a while. Your usual is on us next time.” Keep it to two lines; it should feel like it came from the host stand, not from a campaign.</p></div>
+  <div class="idea"><p class="when">Once a season</p><h3>6. The story</h3><p>One short story from your kitchen: where a recipe came from, the cook who's been with you the longest, the farm your tomatoes come from. No offer. These emails are why people keep opening the others.</p></div>
+
+  <h2>Ticket 4 · Write it like the host</h2>
+  <ul>
+    <li><b>Subject line = the news.</b> “Short rib is back Friday” beats “You won't believe this!” Write it so it can be read in one glance on a phone.</li>
+    <li><b>One email, one ask.</b> Book, come Tuesday, try the dish. If you ask for three things, guests do none.</li>
+    <li><b>Short.</b> Three short paragraphs at most. A photo that shows the food the way it looks on the plate.</li>
+    <li><b>From a person.</b> Sign with a name. Reply-to should be an inbox someone reads.</li>
+    <li><b>Same voice as the room.</b> If your servers joke, your emails can too. If the room is quiet and formal, so is the email.</li>
+  </ul>
+  <div class="table"><table>
+    <thead><tr><th>Instead of…</th><th>Try…</th></tr></thead>
+    <tbody>
+      <tr><td>Our amazing new menu is here!</td><td>Five new dishes, starting tonight</td></tr>
+      <tr><td>Don't miss out!!!</td><td>Tasting night: Friday, 20 seats</td></tr>
+      <tr><td>Newsletter #14</td><td>The tomato salad is back</td></tr>
+      <tr><td>We miss you</td><td>Your usual is on us this week</td></tr>
+    </tbody>
+  </table></div>
+  <p class="ex">Example subject lines, written for this guide</p>
+
+  <h2>Ticket 5 · Count what happens</h2>
+  <p>Your email tool will show opens and clicks. Those are useful for comparing one email with another, but the number that matters is guests at your tables. To connect the two:</p>
+  <ul>
+    <li><b>Give each email something to mention.</b> “Show this email for a free side” or a word to say to the server. Tally it at the register.</li>
+    <li><b>Compare the night of the email with the same night before.</b> If your Thursday specials email goes out at 3 p.m., look at Thursday covers before and after you started.</li>
+    <li><b>Watch unsubscribes.</b> A few after each send is normal. A jump means you sent too often or sent something your guests didn't sign up for.</li>
+  </ul>
+  <p>Keep a simple log: date, subject, opens, clicks, guests who mentioned it. After two months you'll know which emails bring people in and which just get read.</p>
+
+  <h2>Email plus loyalty: who to write to</h2>
+  <p>Email is strongest when you know who your regulars are. A loyalty program tells you who comes back, who's close to a reward and who stopped coming, which turns the win-back and the birthday emails from guesses into notes to the right people. If you're starting both at once, read the five tickets in <a href="/how-to-start-a-restaurant-loyalty-program/">how to start a restaurant loyalty program</a>, then come back here. For more ways to bring new guests in, see the full rail of <a href="/restaurant-marketing-ideas/">restaurant marketing ideas</a>.</p>
+
+  <section class="faq">
+    <h2>Questions from the line</h2>
+    {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+  </section>
+</Guide>

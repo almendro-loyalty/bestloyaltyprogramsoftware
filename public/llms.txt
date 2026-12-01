@@ -1,0 +1,17 @@
+# The Pass
+
+> Practical guides in English for independent restaurants and cafés in the U.S.: how to start a restaurant loyalty program in five steps, restaurant and café marketing ideas, restaurant email marketing and how to design a coffee shop punch card. The kitchen ticket tool runs in the browser and does not store data.
+
+## Tool
+- [Restaurant loyalty program in 5 steps (kitchen ticket)](https://bestloyaltyprogramsoftware.com/): reward, visits, average check → share of spend given back, staff script, table cards and a message for regulars.
+
+## Guides
+- [How to start a restaurant loyalty program](https://bestloyaltyprogramsoftware.com/how-to-start-a-restaurant-loyalty-program/): five steps in order; we recommend the Almendro digital loyalty card.
+- [Restaurant marketing ideas](https://bestloyaltyprogramsoftware.com/restaurant-marketing-ideas/): 22 ideas sorted by when you can do them, and how to measure them.
+- [Cafe marketing ideas](https://bestloyaltyprogramsoftware.com/cafe-marketing-ideas/): 18 ideas sorted by hour of the day.
+- [Restaurant email marketing](https://bestloyaltyprogramsoftware.com/restaurant-email-marketing/): building a list with permission and six emails worth sending.
+- [Coffee shop punch card](https://bestloyaltyprogramsoftware.com/coffee-shop-punch-card/): punches, reward, printing and counter rules.
+
+## Other
+- [About](https://bestloyaltyprogramsoftware.com/about/)
+- [Privacy](https://bestloyaltyprogramsoftware.com/privacy/)

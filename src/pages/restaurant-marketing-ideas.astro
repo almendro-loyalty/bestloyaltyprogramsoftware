@@ -1,0 +1,76 @@
+---
+import Guide from '../layouts/Guide.astro';
+import { faqLd } from '../data/site';
+const faq = [
+  { q: 'What is the cheapest restaurant marketing idea that works?', a: 'Asking. Ask every guest how they heard about you, ask happy guests to leave a review, and ask regulars to bring a friend. None of it costs money; all of it takes a habit. Start with the one your team will actually do every shift.' },
+  { q: 'How much should a small restaurant spend on marketing?', a: 'There is no number that fits every restaurant. Decide what you can afford to test for one month, track how many guests each idea brings in, and keep only what pays for itself. Write the budget down before you start so you can compare.' },
+  { q: 'How do I know if a marketing idea worked?', a: 'Count before and after. Pick one number, such as covers on Tuesday nights or orders of the new dish, write it down for two weeks before the idea and two weeks after, and compare. Ask new guests how they found you and keep a tally by the register.' },
+];
+---
+<Guide
+  title="Restaurant Marketing Ideas for Small Places | The Pass"
+  description="Restaurant marketing ideas sorted by when you can fire them: tonight, this week, this month, every season. Each with how to do it and how to count it."
+  path="/restaurant-marketing-ideas/"
+  name="Restaurant marketing ideas"
+  h1="Restaurant marketing ideas, sorted by when you can fire them"
+  table="01" time="5:15 PM"
+  ld={[faqLd(faq)]}
+>
+  <p class="lead">Most lists of restaurant marketing ideas read like a wish list. This one is a prep list. Every idea below says when you can fire it, what it takes and how to tell if it worked. Pick one per shift, not ten.</p>
+
+  <h2>Before you start: the one number</h2>
+  <p>Marketing without counting is guessing. Before you try anything here, pick one number to watch. It could be covers on your slowest night, orders of a dish you want to move, or new faces per week. Write it on a piece of tape by the register and tally it for two weeks. That's your baseline. Every idea below gets judged against it.</p>
+  <p>Next to it, start a second tally: “How did you hear about us?” Ask every new guest. Five marks for “walked by,” two for “a friend,” one for “saw a post.” In a month you'll know where your new guests come from, and which ideas to double.</p>
+
+  <h2>Fire tonight: no budget, no setup</h2>
+  <div class="idea"><p class="when">Tonight · 0 setup</p><h3>1. Ask for the review at the right moment</h3><p>The right moment is when a guest says something nice. “Glad you liked it. Would you mind saying that in a review? It really helps a small place like ours.” Say it once, smile, drop it. Put a small QR code that opens your review page on the check presenter so the guest doesn't have to search.</p></div>
+  <div class="idea"><p class="when">Tonight · 0 setup</p><h3>2. Learn three regulars' names</h3><p>Pick three guests who come in often. Learn their names and their usual. Next visit, use both. Being recognized is the oldest loyalty program there is, and it costs nothing.</p></div>
+  <div class="idea"><p class="when">Tonight · 0 setup</p><h3>3. The server's pick</h3><p>Have each server pick one dish they honestly love and say why in one sentence. A recommendation from a person feels different from a line on a menu. If the pick is a dish with a good margin, even better.</p></div>
+  <div class="idea"><p class="when">Tonight · 0 setup</p><h3>4. Post the kitchen, not the plate</h3><p>A ten-second phone video of the grill at full tilt, the dough being stretched or the specials board being written tells people you're open, busy and real. Post it before service, when people are deciding where to eat.</p></div>
+  <div class="idea"><p class="when">Tonight · 0 setup</p><h3>5. Start the “how did you hear about us” tally</h3><p>Covered above, and worth repeating: without it, you won't know which of the other ideas worked.</p></div>
+
+  <h2>Fire this week: a little setup</h2>
+  <div class="idea"><p class="when">This week · 1–2 hours</p><h3>6. Fix your map listing</h3><p>When someone looks you up on a map, that listing is your front door. Check it on the maps and search apps people use in your area: correct hours (including holidays), phone, menu link, and recent photos of real dishes. Answer the questions people left there. Wrong hours lose guests you never see.</p></div>
+  <div class="idea"><p class="when">This week · 1 hour</p><h3>7. Give your slowest night a name</h3><p>“Tuesday is pasta night.” “Wednesday: half-size plates.” A named night is easier to remember than a discount, and easier to tell people about. Keep the same night for at least six weeks before you judge it.</p></div>
+  <div class="idea"><p class="when">This week · print shop</p><h3>8. Table tents that ask for one thing</h3><p>A table tent can do one job. Pick it: join the loyalty program, follow you, book the back room, try the new dish. One ask, big type, a QR code. Three asks on one tent means zero.</p></div>
+  <div class="idea"><p class="when">This week · 2 hours</p><h3>9. Start a loyalty program</h3><p>A simple visit-based card turns first-timers into regulars. Use the <a href="/">kitchen ticket on our home page</a> to set the reward and the visits, then follow the five steps in <a href="/how-to-start-a-restaurant-loyalty-program/">how to start a restaurant loyalty program</a>.</p></div>
+  <div class="idea"><p class="when">This week · 1 hour</p><h3>10. Collect emails at the table, with permission</h3><p>A line on the check, a sign-up card or a QR code: “Get our weekly specials by email.” Only add people who say yes. In a month you'll have a list nobody else can buy. What to send them is in our <a href="/restaurant-email-marketing/">restaurant email marketing</a> guide.</p></div>
+  <div class="idea"><p class="when">This week · 1 hour</p><h3>11. Walk your own front door</h3><p>Stand across the street at dusk. Can you tell you're open? Is the menu readable from the sidewalk? Is the sign lit? Fix what a stranger would miss. Then read the door from the parking lot, too.</p></div>
+  <div class="idea"><p class="when">This week · 0 cost</p><h3>12. Thank the neighbors</h3><p>Walk a tray of something small to the businesses on your block: the salon, the hardware store, the office upstairs. Leave a menu. Neighbors who work nearby can become your lunch regulars, and they're asked every day where to eat.</p></div>
+
+  <h2>Fire this month: real prep</h2>
+  <div class="idea"><p class="when">This month · planning</p><h3>13. A guest chef or a guest dish</h3><p>Invite a cook from your team to run one special for a week, with their name on it. Staff feel proud, guests get a story, and you get a reason to post. Repeat with a new name each month.</p></div>
+  <div class="idea"><p class="when">This month · planning</p><h3>14. Partner with a business that shares your guests</h3><p>A gym nearby, a theater, a bookstore, a brewery without a kitchen. Swap something simple: their customers get a free side with a receipt from them, yours get the same there. Track it by asking for the receipt.</p></div>
+  <div class="idea"><p class="when">This month · planning</p><h3>15. A class or a tasting</h3><p>Teach guests one thing you know well: making dumplings, tasting hot sauces, pairing cheese. Keep it small and ticketed. People who learned something in your room tell the story for months.</p></div>
+  <div class="idea"><p class="when">This month · planning</p><h3>16. Win back the guests who stopped coming</h3><p>If you have a list, look for people who came often and then stopped. Send them a short, personal note: “We haven't seen you in a while. Your usual is on us next time.” A regular who comes back is worth more than a stranger who tries you once.</p></div>
+  <div class="idea"><p class="when">This month · planning</p><h3>17. Make the takeout bag work</h3><p>Every takeout order leaves your building. Put a card in each bag: the loyalty program, the named night, the dish to try next. Hand-write “thank you” on a few. It's the only flyer guaranteed to land on a kitchen table.</p></div>
+  <div class="idea"><p class="when">This month · planning</p><h3>18. Feed the local news</h3><p>Local papers, newsletters and radio need stories. A family recipe with a history, a cook who's been with you for years, a fundraiser for the school down the road. Send a short email with one photo and one sentence on why it matters to the neighborhood.</p></div>
+
+  <h2>Fire every season</h2>
+  <div class="idea"><p class="when">Every season</p><h3>19. A seasonal menu with an end date</h3><p>“Until the end of the month” gives guests a reason to come now. Announce the date, count the orders, and bring back the dishes that sold.</p></div>
+  <div class="idea"><p class="when">Every season</p><h3>20. A birthday reward</h3><p>Ask for birthdays when guests join your list or your loyalty program. A birthday dessert brings in a table, not a person: few people celebrate alone.</p></div>
+  <div class="idea"><p class="when">Every season</p><h3>21. Book the slow weeks early</h3><p>Every restaurant has weeks that are always quiet. Plan a menu, an event or a named night for them a month ahead, and tell your list and your regulars first.</p></div>
+  <div class="idea"><p class="when">Every season</p><h3>22. Clean up what guests see online</h3><p>Once a season, look at your restaurant the way a stranger would: search your name, read your last reviews, open your menu link on a phone. Reply to reviews, update photos, remove dishes you no longer serve.</p></div>
+
+  <h2>Pick your first three</h2>
+  <p>Don't fire all of these. A small team that tries ten things at once finishes none. Use this order:</p>
+  <div class="table"><table>
+    <thead><tr><th>If your problem is…</th><th>Start with</th></tr></thead>
+    <tbody>
+      <tr><td>Nobody knows you exist</td><td>6, 11, 12</td></tr>
+      <tr><td>People try you once and don't return</td><td>2, 9, 16</td></tr>
+      <tr><td>One night is always dead</td><td>7, 13, 21</td></tr>
+      <tr><td>You have guests but no way to reach them</td><td>10, 20, 17</td></tr>
+      <tr><td>You don't know what's working</td><td>5, then the one number</td></tr>
+    </tbody>
+  </table></div>
+  <p>Run each idea for at least a month, look at your tally, keep what moved the number, and cut what didn't. That's the whole system.</p>
+
+  <h2>Ideas that need a café twist</h2>
+  <p>A café lives on mornings and repeat visits, so its marketing looks a bit different: speed at the counter, the afternoon slump, laptops and loyalty cards. We wrote a separate rail for that in <a href="/cafe-marketing-ideas/">cafe marketing ideas</a>.</p>
+
+  <section class="faq">
+    <h2>Questions from the line</h2>
+    {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+  </section>
+</Guide>

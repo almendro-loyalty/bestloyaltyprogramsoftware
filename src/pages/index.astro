@@ -1,0 +1,195 @@
+---
+import Base from '../layouts/Base.astro';
+import Almendro from '../components/Almendro.astro';
+import Transition from '../components/Transition.astro';
+import TicketHead from '../components/TicketHead.astro';
+import { GUIDES, faqLd } from '../data/site';
+const faq = [
+  { q: 'Does a small restaurant really need a loyalty program?', a: 'You need a reason for a guest to pick you again instead of the place next door. A loyalty program is the simplest written version of that reason: come back a set number of times and get something you would enjoy. If your regulars already come back on their own, the program thanks them; if they do not, it gives them a nudge.' },
+  { q: 'How many visits should the reward take?', a: 'Start from how often a regular visits you. If most regulars come once a week, a reward every eight to ten visits lands every two months or so, which feels reachable. If they come daily, you can ask for more visits. Use the kitchen ticket above to see what the reward costs you compared with what the guest spends to earn it.' },
+  { q: 'What reward works best?', a: 'Something your guests already order and that costs you little to make: a dessert, a side, a drink, a coffee. A free item usually reads clearer than a percentage off, and it is easier for your staff to ring up.' },
+  { q: 'Is my data saved when I use the kitchen ticket?', a: 'No. The ticket runs in your browser and does not send anything to a server. If you reload the page, it starts over.' },
+];
+---
+<Base
+  title="Restaurant Loyalty Program in 5 Steps | The Pass"
+  description="Plan a restaurant loyalty program on one kitchen ticket: reward, visits, staff script, table cards and the message to regulars. Strike each line, fire it."
+  path="/"
+  ld={[faqLd(faq)]}
+  sticky
+>
+  <section class="hero">
+    <div class="wrap">
+      <span class="kick">THE PASS · ORDER UP</span>
+      <h1>Restaurant loyalty program, fired in five tickets</h1>
+      <p class="lead">A restaurant loyalty program is one promise: come back a set number of times and get something good. Here it is on one kitchen ticket. Fill each line. Strike it when it's done. Fire it tonight.</p>
+    </div>
+  </section>
+  <div class="rail" aria-hidden="true"></div>
+
+  <div class="tool-wrap">
+    <div class="clip" aria-hidden="true"></div>
+    <form class="ticket kt" id="kt" novalidate aria-label="Kitchen ticket: loyalty program in 5 steps">
+      <TicketHead table="12" time="7:42 PM" label="KITCHEN TICKET" />
+      <p class="kt-title">Loyalty program · 5 steps</p>
+      <p class="kt-sub">Example values in <b>your currency</b>. Change them to yours. Nothing leaves this page.</p>
+      <ol>
+        <li class="kt-line" data-line="1">
+          <div class="kt-h"><h2>Pick the reward</h2><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+          <div class="kt-f">
+            <div><label for="rw">Reward</label><input id="rw" type="text" value="Free dessert" maxlength="40" autocomplete="off"></div>
+            <div><label for="rc">What it costs you to make</label><input id="rc" type="number" inputmode="decimal" min="0" step="any" value="3"></div>
+          </div>
+        </li>
+        <li class="kt-line" data-line="2">
+          <div class="kt-h"><h2>Set the visits</h2><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+          <div class="kt-f">
+            <div><label for="vi">Visits to earn it</label><input id="vi" type="number" inputmode="numeric" min="2" max="30" step="1" value="8"></div>
+            <div><label for="ck">Average check per visit</label><input id="ck" type="number" inputmode="decimal" min="0" step="any" value="20"></div>
+          </div>
+        </li>
+        <li class="kt-line" data-line="3">
+          <div class="kt-h"><h2>Train the counter</h2><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+          <p class="kt-say">Say it at the register: <b id="say">“Want a stamp? Visit 8 times and your next dessert is on us.”</b></p>
+        </li>
+        <li class="kt-line" data-line="4">
+          <div class="kt-h"><h2>Tell every table</h2><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+          <div class="kt-checks" role="group" aria-label="Where you will tell guests">
+            <label><input type="checkbox" name="where" value="table tent" checked> Table tent</label>
+            <label><input type="checkbox" name="where" value="menu line" checked> Line on the menu</label>
+            <label><input type="checkbox" name="where" value="note on the check"> Note on the check</label>
+            <label><input type="checkbox" name="where" value="sign by the door"> Sign by the door</label>
+          </div>
+        </li>
+        <li class="kt-line" data-line="5">
+          <div class="kt-h"><h2>Text the regulars</h2><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+          <p class="kt-say">Message for a guest two visits away: <b id="msg">“Two more visits and your dessert is on us. See you soon.”</b></p>
+        </li>
+      </ol>
+
+      <div class="kt-out" id="out" aria-live="polite">
+        <h2>The numbers on this ticket</h2>
+        <p>A regular spends <b id="o-spend">160.00</b> (<span id="o-v">8</span> visits × <span id="o-c">20.00</span>) to earn a reward that costs you <b id="o-cost">3.00</b>.</p>
+        <p class="kt-big" id="o-pct">1.9%</p>
+        <p>That's the share of their spend you give back, or <b id="o-per">0.38</b> per visit. <span id="o-tip"></span></p>
+        <p>Tell guests on: <b id="o-where">table tent, menu line</b>. Lines struck: <b id="o-done">0 of 5</b>.</p>
+      </div>
+      <button type="submit" class="kt-fire" id="fire">FIRE ▸</button>
+      <span class="kt-fired" aria-hidden="true">FIRED</span>
+    </form>
+  </div>
+
+  <div class="home-sec">
+    <Transition campaign="home" title="Ticket fired. Now put the card on their phone" id="transition" hidden>
+      <p slot="lead" class="lead-out" id="t-lead">Your program: Free dessert after 8 visits. Here's where most paper cards go wrong.</p>
+      <Fragment slot="chip">
+        <p>Use this when you sign up:</p>
+        <div class="chip"><span id="t-chip">8 visits · Free dessert</span><button type="button" class="btn sec" id="t-copy">Copy</button></div>
+      </Fragment>
+    </Transition>
+
+    <article class="prose">
+      <h2>What a restaurant loyalty program is (and isn't)</h2>
+      <p>A restaurant loyalty program rewards a guest for coming back. That's it. The guest earns something after a set number of visits, or after spending a set amount, and you get a reason for them to choose you over the place across the street on a Tuesday night.</p>
+      <p>It isn't a discount on every check. A discount pays everyone, including the guest who was never coming back. A loyalty reward pays only the guest who returns, and only after they've returned a few times. That's why it costs less than it looks.</p>
+      <p>It also isn't a marketing campaign that ends. The best programs in small restaurants run quietly for years: the same card, the same reward, the same line at the register. Your staff knows it by heart, and your regulars know exactly what they're working toward.</p>
+
+      <h2>The five tickets, in order</h2>
+      <p>Every loyalty program, from a corner diner to a white-tablecloth room, is built from the same five decisions. Fire them in this order:</p>
+      <ol>
+        <li><b>Pick the reward.</b> Something guests already order and that costs you little: a dessert, a side, a coffee. A free item reads clearer than “10% off.”</li>
+        <li><b>Set the visits.</b> Count how often a regular comes in, then set a number they can reach in a month or two.</li>
+        <li><b>Train the counter.</b> One sentence, the same for everyone, said at the moment the guest pays.</li>
+        <li><b>Tell every table.</b> A table tent, a line on the menu, a note on the check. A program nobody hears about doesn't exist.</li>
+        <li><b>Text the regulars.</b> Remind a guest who's close to the reward, and reach out to one who stopped coming.</li>
+      </ol>
+      <p>The full walk-through, with what to watch for at each step, is in <a href="/how-to-start-a-restaurant-loyalty-program/">how to start a restaurant loyalty program</a>.</p>
+
+      <h2>Visits, spend or a phone card: which one fits a small restaurant</h2>
+      <p>There are two common ways to count loyalty. <b>Visit-based</b> programs give a mark for each visit: after a set number, the guest gets the reward. <b>Spend-based</b> programs give credit for each dollar spent, and the guest trades that credit for rewards.</p>
+      <p>For a small restaurant or café, visits are usually simpler. The guest understands it in one sentence, your staff can explain it in one sentence, and you don't need to track amounts. Spend-based programs make more sense when checks vary a lot from guest to guest and you want the big spenders to earn faster. That takes a system to track, and more explaining at the counter.</p>
+      <p>The card itself can be paper or digital. A paper punch card costs almost nothing to print, but it gets lost and tells you nothing about who comes back. A digital card on the guest's phone fixes both. We compare them line by line in the <a href="/coffee-shop-punch-card/">coffee shop punch card</a> guide.</p>
+
+      <h2>Check your math before you fire</h2>
+      <p>The kitchen ticket above does one calculation that matters: what share of a regular's spend you give back. Here's the same math by hand, with example numbers in your currency:</p>
+      <div class="callout">
+        <span class="ex">Example, not a benchmark</span>
+        <p>Reward costs you 3 to make. It takes 8 visits. The average check is 20.<br>The guest spends 8 × 20 = 160 to earn it.<br>You give back 3 ÷ 160 = 1.9% of that spend, or 3 ÷ 8 = 0.38 per visit.</p>
+      </div>
+      <p>There's no single right percentage. Compare it with what you'd spend to bring in a brand-new guest through ads or flyers. If the number feels too high, add a visit or pick a reward that costs you less to make. If it's tiny, ask yourself whether the reward feels worth chasing to the guest.</p>
+      <p>Count food cost only. The reward is made by staff who are already on shift, in a kitchen that is already hot, so the true extra cost is the ingredients.</p>
+
+      <h2>More tickets for the rest of your marketing</h2>
+      <p>A loyalty program keeps the guests you already have. The rest of the rail is about getting new ones through the door and staying in touch:</p>
+      <ul class="cards">
+        {GUIDES.filter((g) => g.href !== '/how-to-start-a-restaurant-loyalty-program/').map((g) => (
+          <li><small>TABLE {g.table} · {g.time}</small><h3><a href={g.href}>{g.t}</a></h3><p>{g.d}</p></li>
+        ))}
+      </ul>
+
+      <section class="faq">
+        <h2>Questions from the line</h2>
+        {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+      </section>
+    </article>
+  </div>
+
+  <Almendro campaign="home" />
+</Base>
+
+<script>
+const $ = (s: string) => document.querySelector(s) as HTMLElement;
+const num = (id: string) => { const n = parseFloat((($('#' + id) as HTMLInputElement).value || '').replace(',', '.')); return isFinite(n) && n > 0 ? n : 0; };
+const f2 = (n: number) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const form = $('#kt') as HTMLFormElement;
+const trans = $('#transition');
+let fired = false;
+function calc() {
+  const reward = (($('#rw') as HTMLInputElement).value || '').trim() || 'your reward';
+  const cost = num('rc');
+  const visits = Math.max(1, Math.round(num('vi')) || 1);
+  const check = num('ck');
+  const spend = visits * check;
+  const pct = spend ? (cost / spend) * 100 : 0;
+  const item = /^free\s+/i.test(reward) ? reward.replace(/^free\s+/i, '') : '';
+  $('#say').textContent = item ? `“Want a stamp? Visit ${visits} times and your next ${item} is on us.”` : `“Want a stamp? Visit ${visits} times and you get: ${reward}.”`;
+  $('#msg').textContent = item ? `“Two more visits and your ${item} is on us. See you soon.”` : `“Two more visits and you get: ${reward}. See you soon.”`;
+  $('#o-spend').textContent = f2(spend);
+  $('#o-v').textContent = String(visits);
+  $('#o-c').textContent = f2(check);
+  $('#o-cost').textContent = f2(cost);
+  $('#o-pct').textContent = spend ? pct.toFixed(1) + '%' : '—';
+  $('#o-per').textContent = f2(cost / visits);
+  $('#o-tip').textContent = !spend ? 'Add your average check to see the share.' : 'Compare it with what a brand-new guest costs you to bring in. Too high? Add a visit or pick a reward that costs less to make.';
+  const where = Array.from(document.querySelectorAll<HTMLInputElement>('input[name=where]:checked')).map((i) => i.value);
+  $('#o-where').textContent = where.length ? where.join(', ') : 'nowhere yet: tick at least one';
+  $('#o-done').textContent = `${document.querySelectorAll('.kt-line.done').length} of 5`;
+  const chip = `${visits} visits · ${reward}`;
+  $('#t-chip').textContent = chip;
+  $('#t-lead').textContent = `Your program: ${reward} after ${visits} visits. Here's where most paper cards go wrong.`;
+}
+function fire() {
+  calc();
+  fired = true;
+  form.classList.add('is-fired');
+  trans.hidden = false;
+}
+form.addEventListener('input', calc);
+form.addEventListener('change', calc);
+form.addEventListener('submit', (e) => { e.preventDefault(); fire(); trans.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
+document.querySelectorAll<HTMLButtonElement>('.kt-done').forEach((b) => b.addEventListener('click', () => {
+  const li = b.closest('.kt-line') as HTMLElement;
+  const on = !li.classList.contains('done');
+  li.classList.toggle('done', on);
+  b.setAttribute('aria-pressed', String(on));
+  b.textContent = on ? 'Struck' : 'Done';
+  calc();
+  if (document.querySelectorAll('.kt-line.done').length === 5 && !fired) fire();
+}));
+$('#t-copy').addEventListener('click', async () => {
+  const t = $('#t-chip').textContent || '';
+  try { await navigator.clipboard.writeText(t); $('#t-copy').textContent = 'Copied'; }
+  catch { const r = document.createRange(); r.selectNodeContents($('#t-chip')); const s = getSelection(); s?.removeAllRanges(); s?.addRange(r); $('#t-copy').textContent = 'Selected'; }
+});
+calc();
+</script>

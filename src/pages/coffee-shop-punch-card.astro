@@ -1,0 +1,106 @@
+---
+import Guide from '../layouts/Guide.astro';
+import Transition from '../components/Transition.astro';
+import { faqLd } from '../data/site';
+const faq = [
+  { q: 'How many punches should a coffee shop punch card have?', a: 'Base it on how often your regulars buy. For a daily coffee habit, a card of around 10 punches is reached in two weeks; for guests who come twice a week, a smaller card keeps the reward within reach. Count your regulars’ visits for two weeks before you print.' },
+  { q: 'Should the free drink be any size?', a: 'Decide and print it on the card. “Any drink, any size” is generous and simple; “a regular drip coffee” costs you less but may disappoint. Whatever you choose, make it impossible to argue about at the counter.' },
+  { q: 'Can I run a punch card and a discount at the same time?', a: 'You can, but keep them apart in the guest’s mind. Decide whether a discounted drink still earns a punch and print the answer. If every promotion also earns punches, your free drinks arrive faster than you planned, so do the math again with the discount included.' },
+  { q: 'What do I do about lost or copied cards?', a: 'With paper, not much: a lost card starts over and a copied punch is hard to spot. Unique punch shapes help a little. A digital card on the guest’s phone solves both problems because it cannot be lost in another wallet and only your staff can add a stamp.' },
+];
+---
+<Guide
+  title="Coffee Shop Punch Card: Punches, Reward, Print | The Pass"
+  description="Design a coffee shop punch card: how many punches, which reward, what to print front and back, how to stop copies and when to move the card to the phone."
+  path="/coffee-shop-punch-card/"
+  name="Coffee shop punch card"
+  h1="The coffee shop punch card, from the first punch to the free cup"
+  table="07" time="6:40 PM"
+  ld={[faqLd(faq)]}
+>
+  <p class="lead">A coffee shop punch card is the smallest loyalty program there is: a card, a hole punch and a promise. It works because coffee is a habit. Get four things right (the number of punches, the reward, the printing and the rules) and it can run for years.</p>
+
+  <div class="pc" aria-hidden="true">
+    <div class="pc-top"><b>YOUR CAFÉ</b><span>Buy 9, the 10th is on us</span></div>
+    <div class="pc-holes"><i class="x"></i><i class="x"></i><i class="x"></i><i class="x"></i><i></i><i></i><i></i><i></i><i></i><i class="free">FREE</i></div>
+  </div>
+  <p class="ex">Example card, drawn for this guide</p>
+
+  <h2>Step 1 · Count before you print</h2>
+  <p>The right number of punches depends on how often your regulars buy, not on what other cafés do. Spend two weeks noticing the faces you see often and how many times a week they come in. Then pick a card your typical regular can fill in a few weeks.</p>
+  <div class="table"><table>
+    <thead><tr><th>If a regular buys…</th><th>A card of…</th><th>Fills in about…</th></tr></thead>
+    <tbody>
+      <tr><td>Every weekday</td><td>10 punches</td><td>2 weeks</td></tr>
+      <tr><td>Three times a week</td><td>10 punches</td><td>3 to 4 weeks</td></tr>
+      <tr><td>Twice a week</td><td>8 punches</td><td>4 weeks</td></tr>
+      <tr><td>Once a week</td><td>6 punches</td><td>6 weeks</td></tr>
+    </tbody>
+  </table></div>
+  <p class="ex">Example math, not a benchmark</p>
+  <p>A card that takes months to fill ends up in a drawer. A card that fills in days gives away more than you need to. Aim for a reward your regular reaches often enough to feel it.</p>
+
+  <h2>Step 2 · Pick the reward and do the math</h2>
+  <p>The classic is “buy 9, the 10th is free.” Before you print, check what it costs you. Use your own numbers, in your currency:</p>
+  <div class="callout">
+    <span class="ex">Example, in your currency</span>
+    <p>Average drink price: 4. Cost to make a drink (coffee, milk, cup, lid): 1.<br>The guest pays 9 × 4 = 36 to fill the card.<br>The free drink costs you 1: about 2.8% of what they spent.</p>
+  </div>
+  <p>Decide the small print now, so nobody argues at the counter:</p>
+  <ul>
+    <li><b>Which drink?</b> “Any drink, any size” is generous and easy. “A regular coffee” costs less but can feel stingy.</li>
+    <li><b>One punch per what?</b> Per drink or per visit. If a guest buys three coffees for the office, do they get three punches? Pick one rule.</li>
+    <li><b>Pastries count?</b> If food doesn't count, say so on the card.</li>
+    <li><b>Does it expire?</b> If yes, print the date rule. If no, say “no expiry”; guests like it.</li>
+  </ul>
+  <p>If you want to run the numbers for a full restaurant rather than a coffee bar, the <a href="/">kitchen ticket on our home page</a> does the same math with your average check.</p>
+
+  <h2>Step 3 · What to print on it</h2>
+  <p>A punch card is small. Every millimeter counts.</p>
+  <ul>
+    <li><b>Front:</b> your logo, the reward in big letters (“The 10th coffee is on us”) and the punch spaces. Make the last space look different so the goal is obvious.</li>
+    <li><b>Back:</b> the rules in one or two lines, your address, your hours and the guest's name line. A name on the card makes it feel personal and harder to hand around.</li>
+    <li><b>Size:</b> wallet size, so it fits next to bank cards. Anything bigger gets folded.</li>
+    <li><b>Paper:</b> a heavy card stock with a matte finish takes punches and pen well. Glossy finishes can make ink smear.</li>
+    <li><b>Punch:</b> a shaped hole punch (a star, a bean, a heart) rather than a round one. It's harder to copy with an office punch.</li>
+  </ul>
+  <p>Print a small first batch. You'll want to change something once you see the card in guests' hands.</p>
+
+  <h2>Step 4 · Run it at the counter</h2>
+  <ol>
+    <li><b>Offer it at the first visit.</b> “Want a card? Every 10th coffee is on us.” Hand it over with the first punch already done; a card with a punch on it gets kept.</li>
+    <li><b>Punch at the same moment every time</b>, when the guest pays. If baristas punch at different times, guests get skipped.</li>
+    <li><b>Celebrate the free one.</b> Say it out loud: “This one's on us.” Other guests hear it.</li>
+    <li><b>Hand a new card with the free drink</b>, so the habit continues.</li>
+  </ol>
+
+  <h2>Step 5 · Check it after a month</h2>
+  <p>A punch card gives you very little data, so collect what you can by hand. Once a month, look at three things:</p>
+  <ul>
+    <li><b>Cards handed out.</b> Count the blank cards left in the stack. If the stack barely moves, baristas aren't offering it. Go back to Step 4.</li>
+    <li><b>Free drinks given.</b> Keep a tally by the register every time someone redeems a full card. If nobody redeems, the card is too long for how often your guests come in.</li>
+    <li><b>Faces you recognize.</b> Ask your team which regulars are new this month. It's not precise, but it's the closest a paper card gets to telling you whether it works.</li>
+  </ul>
+  <p>Change one thing at a time: the number of punches, the reward or the way you offer it. Print the new version only after a few weeks with the old one, so you can tell which change made the difference.</p>
+
+  <h2>Common punch card mistakes</h2>
+  <ul>
+    <li><b>Starting at zero.</b> A blank card feels like work. One free punch at the start feels like progress.</li>
+    <li><b>Small print nobody reads.</b> If a rule matters, it goes on the front in big letters. If it doesn't matter, drop it.</li>
+    <li><b>Different rules per barista.</b> One gives two punches for a large drink, another gives one. Write the rule down and keep it by the register.</li>
+    <li><b>No end date on a changed program.</b> If you change the card, honor the old one for a set time and say so.</li>
+  </ul>
+
+  <h2>Where paper punch cards break</h2>
+  <p>Paper works on day one. The problems show up in the second month, right when the card should start paying off:</p>
+  <Transition campaign="coffee-shop-punch-card" title="Move the punch card to their phone" id="paper-vs-phone" />
+  <p>If you stay with paper, at least keep a simple tally of free drinks given each week. It's the only number a paper card will ever give you.</p>
+
+  <h2>Beyond the card</h2>
+  <p>A punch card keeps the regulars you have. To bring in new ones, and to fill the afternoon slump, see the rail of <a href="/cafe-marketing-ideas/">cafe marketing ideas</a>. If you run a full-service room as well, the five steps in <a href="/how-to-start-a-restaurant-loyalty-program/">how to start a restaurant loyalty program</a> cover the table side.</p>
+
+  <section class="faq">
+    <h2>Questions from the line</h2>
+    {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+  </section>
+</Guide>

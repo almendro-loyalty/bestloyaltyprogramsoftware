@@ -1,0 +1,9 @@
+---
+// Signature: ticket header «TABLE 12 · 7:42 PM» with grease-pencil marks.
+interface Props { table: string; time: string; label: string }
+const { table, time, label } = Astro.props;
+---
+<div class="th">
+  <span class="th-t">TABLE <b class="th-n">{table}<svg aria-hidden="true" viewBox="0 0 60 34" preserveAspectRatio="none"><path d="M6 18C4 6 30 2 50 6c10 3 8 20-10 24C22 34 6 30 4 20" fill="none" stroke="var(--c3)" stroke-width="2.4" stroke-linecap="round"/></svg></b> · {time}</span>
+  <span class="th-l">{label}</span>
+</div>

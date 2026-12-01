@@ -1,0 +1,90 @@
+---
+import Guide from '../layouts/Guide.astro';
+import Transition from '../components/Transition.astro';
+import Almendro from '../components/Almendro.astro';
+import { faqLd, howToLd } from '../data/site';
+const steps = [
+  { name: 'Pick the reward', text: 'Choose something guests already order and that costs you little to make, such as a dessert, a side or a drink. Write down its food cost.' },
+  { name: 'Set the visits', text: 'Count how often your regulars come in and set a number of visits they can reach in one to two months.' },
+  { name: 'Train the counter', text: 'Write one sentence that every staff member says when a guest pays, and practice it at the pre-shift meeting.' },
+  { name: 'Tell every table', text: 'Announce the program on a table tent, a line on the menu and a note on the check.' },
+  { name: 'Set up the loyalty card', text: 'Put the card on the guest\'s phone so it does not get lost and you can see who comes back and message regulars.' },
+];
+const faq = [
+  { q: 'Should the reward be a free item or a discount?', a: 'A free item is usually clearer. “Every 8th visit, dessert on us” is one sentence; “5% back on future orders” needs math. A free item also costs you only its ingredients, while a discount comes off the full price.' },
+  { q: 'Do I need software to start?', a: 'No. You can start with a printed card and a stamp. The trouble starts later: cards get lost, stamps get copied and you never learn who your regulars are. That is when a digital card on the guest’s phone pays off.' },
+  { q: 'How long until I know if it works?', a: 'Give it at least two full cycles of the reward. If a regular needs two months to earn it, judge the program after four. Count how many guests joined, how many earned the reward and whether your slow nights changed.' },
+];
+---
+<Guide
+  title="How to Start a Restaurant Loyalty Program | The Pass"
+  description="How to start a restaurant loyalty program in five tickets: the reward, the visits, the staff script, the table cards and a card on the guest's phone."
+  path="/how-to-start-a-restaurant-loyalty-program/"
+  name="How to start a loyalty program"
+  h1="How to start a restaurant loyalty program: five tickets, in order"
+  table="12" time="7:42 PM" label="GUIDE · 5 TICKETS"
+  ld={[howToLd('How to start a restaurant loyalty program', steps), faqLd(faq)]}
+  sticky
+>
+  <p class="lead">You don't need a consultant to start a restaurant loyalty program. You need five decisions, made in order, and a staff that says the same sentence at the register. Here they are as five tickets. Strike each one before you fire the next.</p>
+  <p>If you want to work it out on screen first, the <a href="/">kitchen ticket on our home page</a> runs the numbers for you: what the reward costs compared with what a regular spends to earn it.</p>
+
+  <h2>Ticket 01 · Pick the reward</h2>
+  <p>The reward is the whole program in one word. Make it something guests already like and order: a dessert, a side of fries, a glass of house wine, a coffee and pastry. Avoid rewards that need explaining (“a mystery gift”) or that you'd hate to give away on a busy night.</p>
+  <ul>
+    <li><b>Food cost, not menu price.</b> What matters is what the reward costs you to make. A dessert on the menu at a high price may cost you a fraction of that in ingredients.</li>
+    <li><b>Free item over a percentage.</b> “Dessert on us” is easier to understand and to ring up than “10% off your next check.”</li>
+    <li><b>One reward.</b> Menus of rewards are for big chains with apps. A small restaurant needs one reward everybody remembers.</li>
+  </ul>
+  <p class="strike-note"><span class="strike">Pick the reward</span> — when you can say it in three words.</p>
+
+  <h2>Ticket 02 · Set the visits</h2>
+  <p>Too few visits and you're giving food away. Too many and nobody gets there. The right number depends on how often your regulars come in, so count before you choose: for two weeks, note how many times the guests you recognize come back.</p>
+  <div class="callout">
+    <span class="ex">Example math, in your currency</span>
+    <p>A regular comes in about once a week. Reward after 8 visits = roughly every two months.<br>Average check 20. They spend 8 × 20 = 160 to earn a dessert that costs you 3.<br>You give back 3 ÷ 160 = 1.9% of their spend.</p>
+  </div>
+  <p>Count visits, not dollars. A visit is easy to understand, easy to check, and fair to the guest who orders light. If you also want big tables to count, decide a rule now (one mark per check, or one per guest) and say it the same way every time.</p>
+
+  <h2>Ticket 03 · Train the counter</h2>
+  <p>A program lives or dies at the register. If one server mentions it and another forgets, guests won't trust it. Write one sentence and make it the house line:</p>
+  <div class="callout"><p>“Are you on our loyalty card? Every 8th visit, dessert's on us.”</p></div>
+  <ul>
+    <li>Practice it at the pre-shift meeting until everyone says it without thinking.</li>
+    <li>Decide who can give the reward and how it gets rung up, so a new host doesn't have to ask a manager.</li>
+    <li>Decide what happens with a lost card. If the answer is “start over,” say it kindly; if you'd rather not lose the guest, you'll want a card that can't get lost (Ticket 05).</li>
+  </ul>
+
+  <h2>Ticket 04 · Tell every table</h2>
+  <p>A program that only lives in the staff's heads reaches only the guests who ask. Put it where guests already look:</p>
+  <ul>
+    <li><b>A table tent</b> with one line and a QR code. One message per tent.</li>
+    <li><b>A line on the menu</b>, next to the desserts if the reward is a dessert.</li>
+    <li><b>A note on the check</b>: “You're 1 visit closer to a free dessert.”</li>
+    <li><b>A sign by the door</b> for people deciding whether to come in.</li>
+    <li><b>Your list</b>, if you have one: our <a href="/restaurant-email-marketing/">restaurant email marketing</a> guide covers what to send.</li>
+  </ul>
+
+  <h2>Ticket 05 · Set up the loyalty card with Almendro</h2>
+  <p>Now the card itself. A printed card with a rubber stamp works on day one, and it costs almost nothing. The trouble shows up a few weeks in, at the exact moment the program should start paying off:</p>
+
+  <Transition campaign="transicion" title="Fire the last ticket: put the card on their phone" id="transition" />
+
+  <p>With the card on the guest's phone, the last line of the home-page ticket, “text the regulars,” becomes real: you can see who is two visits from the reward and who hasn't been back in a month, and send each of them a note.</p>
+
+  <Almendro campaign="transicion" expanded />
+
+  <h2>After you fire: what to watch</h2>
+  <p>Give the program time. Look at three numbers once a month:</p>
+  <ol>
+    <li><b>Sign-ups.</b> How many guests joined. If it's low, the problem is Ticket 03 or 04: staff aren't asking or guests aren't seeing it.</li>
+    <li><b>Rewards earned.</b> If nobody reaches the reward, the visit count is too high for how often your guests come.</li>
+    <li><b>Your slow nights.</b> Compare them with the weeks before you started. That's the number that pays the rent.</li>
+  </ol>
+  <p>Change one thing at a time, and give each change a few weeks. If you run a café rather than a full-service room, the <a href="/coffee-shop-punch-card/">coffee shop punch card</a> guide covers how many punches fit daily coffee habits.</p>
+
+  <section class="faq">
+    <h2>Questions from the line</h2>
+    {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+  </section>
+</Guide>

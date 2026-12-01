@@ -1,0 +1,84 @@
+---
+import Guide from '../layouts/Guide.astro';
+import { faqLd } from '../data/site';
+const faq = [
+  { q: 'What is the best marketing idea for a new café?', a: 'Get the first visit right and make the second one easy. Be visible from the street, make the first drink great and fast, and hand every new guest a reason to come back, such as a punch card with the first punch done. Everything else builds on regulars.' },
+  { q: 'How do I bring people in during the afternoon?', a: 'Give the afternoon its own reason: a drink or snack that only exists after 2 p.m., a quiet-hours promise for people who want to work or read, or a pairing for the after-school crowd. Name it, put it on the sidewalk sign, and keep it for several weeks before judging.' },
+  { q: 'Should a café be on social media?', a: 'Only if someone on the team enjoys it enough to keep posting. Short, real moments from behind the bar work better than polished photos. If nobody has time, put that energy into your map listing and your regulars instead.' },
+];
+---
+<Guide
+  title="Cafe Marketing Ideas for Every Hour of the Day | The Pass"
+  description="Cafe marketing ideas for the morning rush, the slow afternoon and the weekend: what to try, what it takes and how to tell if you are getting more regulars."
+  path="/cafe-marketing-ideas/"
+  name="Cafe marketing ideas"
+  h1="Cafe marketing ideas for the morning rush and the slow afternoon"
+  table="09" time="7:10 PM"
+  ld={[faqLd(faq)]}
+>
+  <p class="lead">A café isn't a small restaurant. It lives on habits: the same guest, the same drink, most days of the week. So café marketing has two jobs: turn a passer-by into a first visit, and turn a first visit into a habit. These ideas are sorted by the hour they help.</p>
+
+  <h2>First, count your day</h2>
+  <p>Before trying anything, tally your sales by hour for one week. Maybe you'll see a strong morning, a lunch bump and a long quiet afternoon; maybe not. Your tally tells you which hour to work on. Marketing the hour that's already full only makes the line longer.</p>
+  <div class="table"><table>
+    <thead><tr><th>Hour</th><th>Mon</th><th>Tue</th><th>Wed</th><th>…</th></tr></thead>
+    <tbody>
+      <tr><td>7–8</td><td>|||| ||</td><td></td><td></td><td></td></tr>
+      <tr><td>8–9</td><td></td><td></td><td></td><td></td></tr>
+      <tr><td>2–3</td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p class="ex">Example tally sheet: draw it on paper by the register</p>
+
+  <h2>6–10 a.m. · The morning rush</h2>
+  <div class="idea"><p class="when">Rush · speed is marketing</p><h3>1. Make the line feel fast</h3><p>A long line that moves feels fine; a short line that stalls loses guests at the door. Take orders while drinks are being made, prep the most-ordered drink in advance, and put the menu where people read it while they wait, not at the register.</p></div>
+  <div class="idea"><p class="when">Rush · 0 cost</p><h3>2. Remember the usual</h3><p>Regulars at rush hour want one thing: their drink, quickly. Learn the names and orders of your ten most frequent morning guests. Start their drink when they walk in. That's a loyalty program with no card.</p></div>
+  <div class="idea"><p class="when">Rush · small setup</p><h3>3. A morning pairing</h3><p>Coffee plus one pastry at a set price, said out loud at the register. It raises the check without slowing the line, and it gives the guest something to try tomorrow.</p></div>
+  <div class="idea"><p class="when">Rush · small setup</p><h3>4. Order-ahead for the office crowd</h3><p>If offices are near, let them send an order for the team by phone or message before a set time and pick it up ready. One office run can be ten drinks.</p></div>
+
+  <h2>11 a.m.–2 p.m. · Lunch</h2>
+  <div class="idea"><p class="when">Lunch · small setup</p><h3>5. A short lunch board</h3><p>Three items, written on a board you can see from the sidewalk. A café with food at lunch competes with every sandwich shop nearby, so keep it short and good rather than long and average.</p></div>
+  <div class="idea"><p class="when">Lunch · 0 cost</p><h3>6. Walk a tray down the block</h3><p>Bring a tray of small samples to the shops and offices around you, with a card that shows your lunch board. People who work nearby are your easiest regulars: they pass your door every day.</p></div>
+
+  <h2>2–5 p.m. · The slow afternoon</h2>
+  <div class="idea"><p class="when">Afternoon · small setup</p><h3>7. An after-2 drink</h3><p>A drink that only exists in the afternoon: a cold one in summer, a spiced one in winter, something for people who've had their caffeine for the day. “After 2 only” on the sidewalk sign gives people a reason to come at that hour.</p></div>
+  <div class="idea"><p class="when">Afternoon · 0 cost</p><h3>8. Quiet hours</h3><p>Some guests want a calm table to read, study or work. If your afternoon is slow, say so as a feature: “Quiet hours, 2–5.” Make the outlets and the Wi-Fi password easy to find. Decide your laptop rules in advance and post them kindly.</p></div>
+  <div class="idea"><p class="when">Afternoon · small setup</p><h3>9. The after-school stop</h3><p>If there's a school nearby, a small treat for kids and a coffee for the parent picking them up can fill a dead half-hour. Keep it simple and safe; check local rules if you're offering anything to minors.</p></div>
+  <div class="idea"><p class="when">Afternoon · planning</p><h3>10. Host the neighborhood</h3><p>A book club, a knitting circle, a language exchange, a board-game hour. Offer the room in your slowest time; the group buys drinks. Put the schedule on a board by the door.</p></div>
+
+  <h2>Weekends</h2>
+  <div class="idea"><p class="when">Weekend · planning</p><h3>11. A weekend-only item</h3><p>A pastry or drink that only appears on Saturday and Sunday gives weekday regulars a reason to come back on their day off, and gives weekend visitors a reason to remember you.</p></div>
+  <div class="idea"><p class="when">Weekend · planning</p><h3>12. A cupping or a tasting</h3><p>Taste two or three coffees side by side with guests and explain what's different. Keep it short, small and friendly. People who learn something from you trust your recommendations after.</p></div>
+  <div class="idea"><p class="when">Weekend · small setup</p><h3>13. Beans to take home</h3><p>Sell the coffee you brew, bagged, with a card on how to make it at home. Guests take your café into their kitchen every morning.</p></div>
+
+  <h2>All day, every day</h2>
+  <div class="idea"><p class="when">All day · this week</p><h3>14. A punch card that gets kept</h3><p>Coffee is a habit, and a punch card rewards the habit. Hand it over with the first punch already done. How many punches, which reward and what to print are in the <a href="/coffee-shop-punch-card/">coffee shop punch card</a> guide.</p></div>
+  <div class="idea"><p class="when">All day · this week</p><h3>15. The sidewalk sign</h3><p>Change it every day. One line, readable from across the street: the afternoon drink, the weekend pastry, something funny. A sign that never changes becomes invisible.</p></div>
+  <div class="idea"><p class="when">All day · 1 hour</p><h3>16. Your map listing</h3><p>Correct hours, photos of the real counter and drinks, and the menu. If you open early, say it clearly; for a café, the opening hour is often the whole decision.</p></div>
+  <div class="idea"><p class="when">All day · 0 cost</p><h3>17. Post from behind the bar</h3><p>A latte being poured, a new bag of beans opened, the first croissant out of the oven. Short, real and posted at the hour it happens.</p></div>
+  <div class="idea"><p class="when">All day · planning</p><h3>18. Collect emails with permission</h3><p>A small sign by the register: “Get the weekend special by email.” One email a week, short. What to send is in <a href="/restaurant-email-marketing/">restaurant email marketing</a>; the same rules apply to a café.</p></div>
+
+  <h2>Mistakes that cost a café its regulars</h2>
+  <ul>
+    <li><b>Changing the usual without warning.</b> A regular who finds a new recipe, a new size or a new price with no explanation feels it. Tell them first, at the counter.</li>
+    <li><b>Running out of the morning staple.</b> If the pastry that pairs with the morning coffee is gone by 8:30, the habit breaks. Bake or order for the rush, not for the average.</li>
+    <li><b>Forgetting the second visit.</b> It's easy to aim all your marketing at new faces. The cheaper win is giving every new face a reason to come back tomorrow.</li>
+  </ul>
+
+  <h2>Which three to start with</h2>
+  <div class="table"><table>
+    <thead><tr><th>If…</th><th>Start with</th></tr></thead>
+    <tbody>
+      <tr><td>Your mornings are full but afternoons are dead</td><td>7, 8, 10</td></tr>
+      <tr><td>People try you once and don't come back</td><td>2, 14, 18</td></tr>
+      <tr><td>You're new and nobody knows you</td><td>6, 15, 16</td></tr>
+      <tr><td>Your line scares people away</td><td>1, 4, 3</td></tr>
+    </tbody>
+  </table></div>
+  <p>Run each one for a few weeks, check your hourly tally, keep what moved it. For ideas that fit a full-service kitchen, see <a href="/restaurant-marketing-ideas/">restaurant marketing ideas</a>; to set up rewards for regulars step by step, see <a href="/how-to-start-a-restaurant-loyalty-program/">how to start a loyalty program</a>.</p>
+
+  <section class="faq">
+    <h2>Questions from the line</h2>
+    {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+  </section>
+</Guide>
