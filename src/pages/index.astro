@@ -21,8 +21,10 @@ const faq = [
   <section class="hero">
     <div class="wrap">
       <span class="kick">THE PASS · ORDER UP</span>
-      <h1>Restaurant loyalty program, fired in five tickets</h1>
-      <p class="lead">A restaurant loyalty program is one promise: come back a set number of times and get something good. Here it is on one kitchen ticket. Fill each line. Strike it when it's done. Fire it tonight.</p>
+      <h1>Start a restaurant loyalty program in five steps</h1>
+      <p class="frase">Pick the reward, set the visits and print your plan tonight.</p>
+      <a class="btn btn-heroe" href="#kt">Plan your program</a>
+      <p class="pasos-l"><span><b>1</b> Pick the reward ·</span> <span><b>2</b> Set the visits ·</span> <span><b>3</b> Print the plan</span></p>
     </div>
   </section>
   <div class="rail" aria-hidden="true"></div>
@@ -80,7 +82,8 @@ const faq = [
   </div>
 
   <div class="home-sec">
-    <Transition campaign="home" title="Ticket fired. Now put the card on their phone" id="transition" hidden>
+    <p class="lead lead-home">A restaurant loyalty program is one promise: come back a set number of times and get something good. Here it is on one kitchen ticket. Fill each line. Strike it when it's done. Fire it tonight.</p>
+    <Transition title="Ticket fired. Now put the card on their phone" id="transition" hidden>
       <p slot="lead" class="lead-out" id="t-lead">Your program: Free dessert after 8 visits. Here's where most paper cards go wrong.</p>
       <Fragment slot="chip">
         <p>Use this when you sign up:</p>
@@ -134,7 +137,7 @@ const faq = [
     </article>
   </div>
 
-  <Almendro campaign="home" />
+  <Almendro />
 </Base>
 
 <script>
@@ -168,14 +171,17 @@ function calc() {
   $('#t-chip').textContent = chip;
   $('#t-lead').textContent = `Your program: ${reward} after ${visits} visits. Here's where most paper cards go wrong.`;
 }
+let avisado = false;
+function resultado() { if (!avisado) { avisado = true; document.dispatchEvent(new CustomEvent('alm:resultado')); } }
 function fire() {
   calc();
+  resultado();
   fired = true;
   form.classList.add('is-fired');
   trans.hidden = false;
 }
-form.addEventListener('input', calc);
-form.addEventListener('change', calc);
+form.addEventListener('input', () => { calc(); resultado(); });
+form.addEventListener('change', () => { calc(); resultado(); });
 form.addEventListener('submit', (e) => { e.preventDefault(); fire(); trans.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); });
 document.querySelectorAll<HTMLButtonElement>('.kt-done').forEach((b) => b.addEventListener('click', () => {
   const li = b.closest('.kt-line') as HTMLElement;
@@ -184,6 +190,7 @@ document.querySelectorAll<HTMLButtonElement>('.kt-done').forEach((b) => b.addEve
   b.setAttribute('aria-pressed', String(on));
   b.textContent = on ? 'Struck' : 'Done';
   calc();
+  resultado();
   if (document.querySelectorAll('.kt-line.done').length === 5 && !fired) fire();
 }));
 $('#t-copy').addEventListener('click', async () => {

@@ -1,8 +1,10 @@
 export const SITE = 'https://bestloyaltyprogramsoftware.com';
 export const DOMAIN = 'bestloyaltyprogramsoftware.com';
 export const NAME = 'The Pass';
-export const almendroUrl = (campaign: string) =>
-  `https://merchant.almendroapp.com/business/sign_up?utm_source=bestloyaltyprogramsoftware.com&utm_medium=referral&utm_campaign=${campaign}`;
+// UTM (D7): utm_campaign = <lugar>__<ruta>. lugar: bloque | transicion | barra | guia. ruta: page slug («home» for «/»).
+export const ruta = (path: string) => path.replace(/^\/+|\/+$/g, '') || 'home';
+export const almendroUrl = (lugar: 'bloque' | 'transicion' | 'barra' | 'guia', path: string) =>
+  `https://merchant.almendroapp.com/business/sign_up?utm_source=bestloyaltyprogramsoftware.com&utm_medium=referral&utm_campaign=${lugar}__${ruta(path)}`;
 
 export const NAV = [
   { href: '/restaurant-marketing-ideas/', label: 'Ideas' },
