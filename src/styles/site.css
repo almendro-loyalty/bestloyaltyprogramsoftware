@@ -236,3 +236,7 @@ main{display:block}
   .kt-line{padding-top:6px}
   .kt-f{margin-top:4px}
 }
+/* T6: imagen humana del héroe (una sola, debajo de la herramienta del héroe) */
+.heroe-foto{margin:32px auto 8px;max-width:880px;padding:0 clamp(14px,4vw,40px)}
+.heroe-foto img{display:block;width:100%;height:auto;border:2px solid var(--c5);box-shadow:5px 5px 0 var(--c1)}
+@media (min-width:1100px){#main{position:relative}.heroe-foto{position:absolute;top:130px;right:max(40px,calc((100% - 1180px)/2 + 40px));width:min(480px,calc(100% - 700px));max-width:none;margin:0;padding:0}}
