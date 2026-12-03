@@ -1,6 +1,7 @@
 ---
 import Guide from '../layouts/Guide.astro';
 import { faqLd } from '../data/site';
+import BloqueGuia from '../components/BloqueGuia.astro';
 const faq = [
   { q: 'What is the best marketing idea for a new café?', a: 'Get the first visit right and make the second one easy. Be visible from the street, make the first drink great and fast, and hand every new guest a reason to come back, such as a punch card with the first punch done. Everything else builds on regulars.' },
   { q: 'How do I bring people in during the afternoon?', a: 'Give the afternoon its own reason: a drink or snack that only exists after 2 p.m., a quiet-hours promise for people who want to work or read, or a pairing for the after-school crowd. Name it, put it on the sidewalk sign, and keep it for several weeks before judging.' },
@@ -81,4 +82,5 @@ const faq = [
     <h2>Questions from the line</h2>
     {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
   </section>
+  <BloqueGuia tema="Good cafe marketing" ruta="/cafe-marketing-ideas/" />
 </Guide>

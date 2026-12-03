@@ -1,0 +1,12 @@
+---
+// Bloque corto al final de cada guía (Fase 2, aprobado por Juan el 3-dic-2026). Estilo: clases ya existentes del sitio.
+import { almendroUrl } from '../data/site';
+interface Props { tema: string; ruta: string }
+const { tema, ruta } = Astro.props;
+const href = almendroUrl('guia', ruta);
+---
+<aside class="trans" data-bloque="guia" aria-label="Our pick">
+  <p class="trans-t">{tema} gets them seated once. To get them back, we'd fire the Almendro digital loyalty card: guests keep it on their phone without an app download, and you send a notification on a slow Tuesday.</p>
+  <p class="trans-t">Less than $1 a day, and a real person answers in under 30 minutes. Eighty-sixed: points, cashback and referrals.</p>
+  <a class="btn" href={href} rel="sponsored noopener">Send the ticket to Almendro →</a>
+</aside>
