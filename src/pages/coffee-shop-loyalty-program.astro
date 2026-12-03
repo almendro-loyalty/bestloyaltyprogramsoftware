@@ -1,0 +1,110 @@
+---
+import Guide from '../layouts/Guide.astro';
+import Almendro from '../components/Almendro.astro';
+import { faqLd } from '../data/site';
+import { EXAMPLE, SIGNS, lines } from '../data/cafe';
+const l = lines(EXAMPLE);
+const faq = [
+  { q: 'Is Corner Espresso a real cafe?', a: 'No. It is a made-up coffee bar so you can see every ticket filled in. Change the name, the reward and the punches to yours.' },
+  { q: 'Does a coffee shop loyalty program cost a lot to run?', a: 'The reward is the main cost, and only regulars who come back earn it. Count the ingredients of the free drink, not its menu price, and compare that with what the guest spent to earn it.' },
+  { q: 'Are the tickets saved?', a: 'No. They run in your browser and nothing is sent anywhere. Print them before you leave the page.' },
+];
+---
+<Guide
+  title="Coffee Shop Loyalty Program in 5 Tickets | The Pass"
+  description="Plan a coffee shop loyalty program on five tickets: reward, punches, bar script, where the line waits and the message to regulars. Filled in for a cafe."
+  path="/coffee-shop-loyalty-program/"
+  name="Coffee shop loyalty program"
+  h1="Run a coffee shop loyalty program off five tickets"
+  table="10" time="7:20 PM"
+  ld={[faqLd(faq)]}
+>
+  <p class="lead">A coffee shop loyalty program is one promise to the people in your morning line: keep coming back and a drink is on the house. Below it is on five tickets, already filled in for a made-up coffee bar, Corner Espresso. Change each line to yours, strike it when it's done and print the lot.</p>
+
+  <h2>How does a coffee shop loyalty program work?</h2>
+  <p>Each visit with a purchase earns a punch or a stamp. After a set number, the guest gets a reward, usually a free drink. That's the whole mechanic. It works especially well for coffee because the habit is already there: many regulars buy a coffee most mornings, so the reward comes around fast enough to feel real, and the card gives them a reason to make that habit yours instead of the place next door.</p>
+  <p>What makes it a program rather than a card is everything around the punch: a reward the bar can explain in one breath, a sign the line can read, and someone who notices when a regular goes quiet. That is what the five tickets below are for.</p>
+
+  <h2>How many punches on a coffee loyalty card?</h2>
+  <p>Count your regulars before you decide. If most of them come daily, ten punches lands the reward in about two weeks. If they come twice a week, eight keeps it within reach. More than twelve and the card ends up in a drawer before it's full. The full template, with what to print front and back, is in the <a href="/coffee-shop-punch-card/">coffee shop punch card template</a>.</p>
+
+  <h2>What reward should a coffee shop give?</h2>
+  <p>A drink your guests already order, said plainly. "A free latte" beats "10% off" because everyone at the bar understands it and nobody has to do math at the register. Decide the edge cases before launch (any size? oat milk extra?) and print the answer. Count what the drink costs you in ingredients, not its menu price: that's the real cost of the reward.</p>
+
+  <h2>The five tickets, filled in for a coffee bar</h2>
+  <div class="kt kt-in" id="cl" role="group" aria-label="Five tickets for a coffee shop loyalty program">
+    <p class="kt-sub"><span class="ex">Example: Corner Espresso is a made-up cafe</span> Change the fields; the script, the sign and the message update on their own.</p>
+    <div class="kt-f"><div><label for="cl-s">Your cafe</label><input id="cl-s" type="text" value={EXAMPLE.shop} maxlength="40" autocomplete="organization"></div></div>
+    <ol>
+      <li class="kt-line"><div class="kt-h"><h3>Pick the reward</h3><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+        <div class="kt-f"><div><label for="cl-r">Reward</label><input id="cl-r" type="text" value={EXAMPLE.reward} maxlength="40" autocomplete="off"></div></div></li>
+      <li class="kt-line"><div class="kt-h"><h3>Set the punches</h3><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+        <div class="kt-f"><div><label for="cl-n">Punches to earn it</label><input id="cl-n" type="number" inputmode="numeric" min="2" max="20" step="1" value={EXAMPLE.punches}></div></div></li>
+      <li class="kt-line"><div class="kt-h"><h3>Script for the bar</h3><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+        <p class="kt-say">Say it when you hand over the cup: <b id="cl-say">{l.say}</b></p></li>
+      <li class="kt-line"><div class="kt-h"><h3>Where the line waits</h3><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+        <div class="kt-checks" role="group" aria-label="Where the sign goes">
+          {SIGNS.map((s) => <label><input type="checkbox" name="sign" value={s.l} checked={s.on}> {s.l}</label>)}
+        </div>
+        <p class="kt-say">The sign: <b id="cl-sign">{l.sign}</b></p></li>
+      <li class="kt-line"><div class="kt-h"><h3>Message to regulars</h3><button type="button" class="kt-done" aria-pressed="false">Done</button></div>
+        <p class="kt-say">For a regular two punches away: <b id="cl-msg">{l.msg}</b></p></li>
+    </ol>
+    <p class="kt-sub" id="cl-sum" aria-live="polite">Lines struck: 0 of 5.</p>
+    <button type="button" class="btn" id="cl-print">Print the five tickets</button>
+  </div>
+  <p>These are the same five decisions as the restaurant version, in the same order; the reasoning behind each ticket is in <a href="/how-to-start-a-restaurant-loyalty-program/">how to start a restaurant loyalty program</a>.</p>
+
+  <h2>Coffee shop promotion ideas to launch it</h2>
+  <ul>
+    <li><b>Start everyone with one punch.</b> A card with progress on it gets kept.</li>
+    <li><b>Launch on your slowest morning.</b> The barista has time to explain it to each guest.</li>
+    <li><b>Put the sign where the line waits.</b> People read the menu board while they queue; that's where the reward belongs.</li>
+    <li><b>Celebrate the first free drink out loud.</b> The rest of the line hears that it's real.</li>
+  </ul>
+  <p>More ideas for the morning rush, the dead afternoon and the weekend are in <a href="/cafe-marketing-ideas/">cafe marketing ideas</a>.</p>
+
+  <h2>Paper punch card or a card on the phone?</h2>
+  <p>Paper is cheap to start and every guest understands it. Then it gets lost in a coat pocket, washed, or punched with a hole punch bought at the corner store, and it never tells you who stopped coming. A card on the guest's phone fixes all three: it can't be lost in another wallet, only your staff can add a punch, and you can see who your regulars are. Many cafes start on paper for a month to test the reward, then move the card to the phone.</p>
+  <p>Whichever you pick, keep the same reward and the same number of punches when you switch, and honor the paper cards already in wallets: a regular who loses progress in the move is the one you built the program for.</p>
+
+  <section class="faq">
+    <h2>Questions from the line</h2>
+    {faq.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+  </section>
+
+  <Fragment slot="after"><Almendro /></Fragment>
+</Guide>
+
+<style is:global>
+.kt.kt-in{transform:none;padding:6px 0 4px;margin:0 0 1em}
+.kt-in .kt-h h3{font-size:19px;margin:0;letter-spacing:.05em}
+.kt-in .kt-line.done .kt-h h3{text-decoration:line-through;text-decoration-color:var(--c3);text-decoration-thickness:3px;opacity:.75}
+.kt-in .ex{margin-right:6px}
+@media print{
+  body *{visibility:hidden}
+  #cl,#cl *{visibility:visible}
+  #cl{position:absolute;left:0;top:0;width:100%}
+  #cl .kt-done,#cl-print{display:none}
+}
+</style>
+
+<script>
+import { lines } from '../data/cafe';
+const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+const box = $('cl');
+function upd() {
+  const l = lines({ shop: $('cl-s').value, reward: $('cl-r').value, punches: +$('cl-n').value });
+  $('cl-say').textContent = l.say; $('cl-msg').textContent = l.msg; $('cl-sign').textContent = l.sign;
+  const n = box.querySelectorAll('.kt-line.done').length;
+  $('cl-sum').textContent = `Lines struck: ${n} of 5.` + (n === 5 ? ' All five done: print them and pin them by the machine.' : '');
+}
+box.addEventListener('input', upd);
+box.querySelectorAll<HTMLButtonElement>('.kt-done').forEach((b) => b.addEventListener('click', () => {
+  const li = b.closest('.kt-line') as HTMLElement;
+  const on = !li.classList.contains('done');
+  li.classList.toggle('done', on); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Struck' : 'Done';
+  upd();
+}));
+$('cl-print').addEventListener('click', () => window.print());
+</script>
